@@ -1,0 +1,27 @@
+.table-container{
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgb(0, 0,0, 1);
+    overflow-x: auto;
+    margin: 20px 0;
+}
+.table-container table{
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.table-container th{
+   background-color: #343a40;
+   color: white;
+   padding: 12px;
+   text-align: left;
+}
+.table-container td{
+    padding: 12px;
+    border-bottom: 1px soid #e0e0e0;
+
+}
+.table-container tr:hover{
+    background: #f1f1f1;
+}
